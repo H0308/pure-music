@@ -1,6 +1,36 @@
 {
   "repo": "H0308/pure-music",
-  "fetchedAt": "2027-01-01T09:31:23.211Z",
-  "latest": null,
-  "releases": []
+  "fetchedAt": "2027-01-01T10:40:35.122Z",
+  "latest": {
+    "tag": "v0.1.0",
+    "version": "0.1.0",
+    "name": "Pure Music v0.1.0",
+    "publishedAt": "2027-01-01T10:38:28Z",
+    "htmlUrl": "https://github.com/H0308/pure-music/releases/tag/v0.1.0",
+    "body": "## Pure Music v0.1.0\r\n\r\n适用于 Windows 10 / 11（64 位）。\r\n\r\n### 本次更新\r\n- 首个正式版本发布，采用 Rust 原生 WASAPI 共享模式音频引擎，支持默认直通旁路、保调变速、不变速变调、10 段均衡器、空间混响与声场调节。\r\n- 集成独立进程离线人声与伴奏分离（优先 DirectML 硬件加速，不可用时回退 CPU），支持双轨混音与按需下载模型。\r\n- 适配 Mica / Acrylic 窗口材质与液态玻璃浮层，集成 SMTC 系统媒体控制、自适应浅深色任务栏缩略图按钮、系统托盘、全局快捷键与全屏自动省内存回收。\r\n- 提供多平台统一曲库体验与独立于平台的 SQLite 本地收藏、混合歌单及逐字/双语歌词。\r\n- 内置自定义圆角磨砂安装与卸载程序，支持应用内签名检查与覆盖升级。\r\n\r\n### 安装与校验\r\n- 下载 `PureMusic-0.1.0-x64-setup.exe` 双击即可安装，默认安装至当前用户目录且无需管理员权限。\r\n- 覆盖升级会自动保留本地登录会话、收藏歌单、设置与缓存；卸载时默认不删除个人数据。\r\n- 若首次运行遇到 Windows SmartScreen 提示，请核对下载来源为 `H0308/pure-music` 官方 Releases，并对照 `SHA256SUMS.txt` 校验哈希后，点击「更多信息」→「仍要运行」。",
+    "prerelease": false,
+    "installer": {
+      "name": "PureMusic-0.1.0-x64-setup.exe",
+      "url": "https://github.com/H0308/pure-music/releases/download/v0.1.0/PureMusic-0.1.0-x64-setup.exe",
+      "size": 37813248
+    },
+    "checksumUrl": "https://github.com/H0308/pure-music/releases/download/v0.1.0/SHA256SUMS.txt"
+  },
+  "releases": [
+    {
+      "tag": "v0.1.0",
+      "version": "0.1.0",
+      "name": "Pure Music v0.1.0",
+      "publishedAt": "2027-01-01T10:38:28Z",
+      "htmlUrl": "https://github.com/H0308/pure-music/releases/tag/v0.1.0",
+      "body": "## Pure Music v0.1.0\r\n\r\n适用于 Windows 10 / 11（64 位）。\r\n\r\n### 本次更新\r\n- 首个正式版本发布，采用 Rust 原生 WASAPI 共享模式音频引擎，支持默认直通旁路、保调变速、不变速变调、10 段均衡器、空间混响与声场调节。\r\n- 集成独立进程离线人声与伴奏分离（优先 DirectML 硬件加速，不可用时回退 CPU），支持双轨混音与按需下载模型。\r\n- 适配 Mica / Acrylic 窗口材质与液态玻璃浮层，集成 SMTC 系统媒体控制、自适应浅深色任务栏缩略图按钮、系统托盘、全局快捷键与全屏自动省内存回收。\r\n- 提供多平台统一曲库体验与独立于平台的 SQLite 本地收藏、混合歌单及逐字/双语歌词。\r\n- 内置自定义圆角磨砂安装与卸载程序，支持应用内签名检查与覆盖升级。\r\n\r\n### 安装与校验\r\n- 下载 `PureMusic-0.1.0-x64-setup.exe` 双击即可安装，默认安装至当前用户目录且无需管理员权限。\r\n- 覆盖升级会自动保留本地登录会话、收藏歌单、设置与缓存；卸载时默认不删除个人数据。\r\n- 若首次运行遇到 Windows SmartScreen 提示，请核对下载来源为 `H0308/pure-music` 官方 Releases，并对照 `SHA256SUMS.txt` 校验哈希后，点击「更多信息」→「仍要运行」。",
+      "prerelease": false,
+      "installer": {
+        "name": "PureMusic-0.1.0-x64-setup.exe",
+        "url": "https://github.com/H0308/pure-music/releases/download/v0.1.0/PureMusic-0.1.0-x64-setup.exe",
+        "size": 37813248
+      },
+      "checksumUrl": "https://github.com/H0308/pure-music/releases/download/v0.1.0/SHA256SUMS.txt"
+    }
+  ]
 }
