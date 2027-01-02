@@ -1,22 +1,37 @@
 {
   "repo": "H0308/pure-music",
-  "fetchedAt": "2027-01-02T12:55:27.481Z",
+  "fetchedAt": "2027-01-02T13:36:03.145Z",
   "latest": {
-    "tag": "v0.1.1",
-    "version": "0.1.1",
-    "name": "Pure Music v0.1.1",
-    "publishedAt": "2027-01-01T11:55:21Z",
-    "htmlUrl": "https://github.com/H0308/pure-music/releases/tag/v0.1.1",
-    "body": "## Pure Music v0.1.1\r\n\r\n适用于 Windows 10 / 11（64 位）。\r\n\r\n### 本次更新\r\n- 修复正式版磨砂玻璃与液态玻璃效果与开发版不一致的问题（调整 CSS `backdrop-filter` 声明顺序，避免生产构建压缩后标准属性被丢弃）。\r\n\r\n### 升级与安装说明\r\n- 已安装 `v0.1.0` 的用户可直接在软件「设置 → 快捷键与系统 → 版本与更新」内检查并更新至 `v0.1.1`。\r\n- 覆盖升级会自动保留本地登录会话、收藏歌单、设置与缓存；卸载时默认不删除个人数据。\r\n- 手动安装请下载 `PureMusic-0.1.1-x64-setup.exe`，如遇 Windows SmartScreen 提示，可对照 `SHA256SUMS.txt` 校验哈希后点击「更多信息」→「仍要运行」。",
+    "tag": "v0.1.2",
+    "version": "0.1.2",
+    "name": "Pure Music v0.1.2",
+    "publishedAt": "2027-01-02T13:34:15Z",
+    "htmlUrl": "https://github.com/H0308/pure-music/releases/tag/v0.1.2",
+    "body": "## Pure Music v0.1.2\r\n\r\n适用于 Windows 10 / 11（64 位）。\r\n\r\n### 新增功能\r\n- 任务栏歌词本机 WebSocket 扩展协议升级至 v2（向后兼容 v1）：新增 `protocolVersion`、`capabilities`、曲目原始平台标识（`source` / `rawId` / `songId` / `mediaMid`）、精简队列 `platformLiked`、双端收藏目标 `likeTargets`、`platform_like_changed` 与 `like_error` 事件，支持通过 `target` 参数分别写入本应用或平台账号收藏，并支持后台切歌歌词补推；播控栏新增任务栏歌词连接状态气泡入口，设置页新增配套工具推荐与状态展示。\r\n- 发现页推荐歌单与新歌速递支持分页切换与按需加载更多，并记忆页面滚动位置。\r\n- 搜索页优化空状态布局，新增快捷分类入口与双列热搜榜。\r\n- 开发版使用独立的应用标识（`com.local.puremusic.dev`）、名称与图标，可与正式版并行互不干扰。\r\n\r\n### 体验优化\r\n- 重构刷歌界面布局与主视觉舞台样式，改善封面氛围与操作层次。\r\n- 全局加载指示器改为 Logo 双翼动画。\r\n- 精简循环模式选项，移除「关闭」态，仅保留「列表循环」与「单曲循环」（扩展协议旧值 `off` 自动归一为 `list`）。\r\n- 统一主视图滚动条样式并避让悬浮播控栏轨道。\r\n- 更新官网文档中心，支持明暗主题截图切换与更新日志 Markdown 富文本渲染。\r\n\r\n### 问题修复\r\n- 修复 QQ 音乐歌单标题、创建者昵称与描述中的 HTML 实体与换行展示异常。\r\n- 修复开发版开始菜单快捷方式与注册表清理逻辑，避免影响正式版注册信息。\r\n\r\n### 升级与安装说明\r\n- 已安装 `v0.1.1` 及更早版本的用户可直接在软件「设置 → 快捷键与系统 → 版本与更新」内检查并更新至 `v0.1.2`。\r\n- 覆盖升级会自动保留本地登录会话、收藏歌单、设置与缓存；卸载时默认不删除个人数据。\r\n- 手动安装请下载 `PureMusic-0.1.2-x64-setup.exe`，如遇 Windows SmartScreen 提示，可对照 `SHA256SUMS.txt` 校验哈希后点击「更多信息」→「仍要运行」。",
     "prerelease": false,
     "installer": {
-      "name": "PureMusic-0.1.1-x64-setup.exe",
-      "url": "https://github.com/H0308/pure-music/releases/download/v0.1.1/PureMusic-0.1.1-x64-setup.exe",
-      "size": 37837824
+      "name": "PureMusic-0.1.2-x64-setup.exe",
+      "url": "https://github.com/H0308/pure-music/releases/download/v0.1.2/PureMusic-0.1.2-x64-setup.exe",
+      "size": 37938688
     },
-    "checksumUrl": "https://github.com/H0308/pure-music/releases/download/v0.1.1/SHA256SUMS.txt"
+    "checksumUrl": "https://github.com/H0308/pure-music/releases/download/v0.1.2/SHA256SUMS.txt"
   },
   "releases": [
+    {
+      "tag": "v0.1.2",
+      "version": "0.1.2",
+      "name": "Pure Music v0.1.2",
+      "publishedAt": "2027-01-02T13:34:15Z",
+      "htmlUrl": "https://github.com/H0308/pure-music/releases/tag/v0.1.2",
+      "body": "## Pure Music v0.1.2\r\n\r\n适用于 Windows 10 / 11（64 位）。\r\n\r\n### 新增功能\r\n- 任务栏歌词本机 WebSocket 扩展协议升级至 v2（向后兼容 v1）：新增 `protocolVersion`、`capabilities`、曲目原始平台标识（`source` / `rawId` / `songId` / `mediaMid`）、精简队列 `platformLiked`、双端收藏目标 `likeTargets`、`platform_like_changed` 与 `like_error` 事件，支持通过 `target` 参数分别写入本应用或平台账号收藏，并支持后台切歌歌词补推；播控栏新增任务栏歌词连接状态气泡入口，设置页新增配套工具推荐与状态展示。\r\n- 发现页推荐歌单与新歌速递支持分页切换与按需加载更多，并记忆页面滚动位置。\r\n- 搜索页优化空状态布局，新增快捷分类入口与双列热搜榜。\r\n- 开发版使用独立的应用标识（`com.local.puremusic.dev`）、名称与图标，可与正式版并行互不干扰。\r\n\r\n### 体验优化\r\n- 重构刷歌界面布局与主视觉舞台样式，改善封面氛围与操作层次。\r\n- 全局加载指示器改为 Logo 双翼动画。\r\n- 精简循环模式选项，移除「关闭」态，仅保留「列表循环」与「单曲循环」（扩展协议旧值 `off` 自动归一为 `list`）。\r\n- 统一主视图滚动条样式并避让悬浮播控栏轨道。\r\n- 更新官网文档中心，支持明暗主题截图切换与更新日志 Markdown 富文本渲染。\r\n\r\n### 问题修复\r\n- 修复 QQ 音乐歌单标题、创建者昵称与描述中的 HTML 实体与换行展示异常。\r\n- 修复开发版开始菜单快捷方式与注册表清理逻辑，避免影响正式版注册信息。\r\n\r\n### 升级与安装说明\r\n- 已安装 `v0.1.1` 及更早版本的用户可直接在软件「设置 → 快捷键与系统 → 版本与更新」内检查并更新至 `v0.1.2`。\r\n- 覆盖升级会自动保留本地登录会话、收藏歌单、设置与缓存；卸载时默认不删除个人数据。\r\n- 手动安装请下载 `PureMusic-0.1.2-x64-setup.exe`，如遇 Windows SmartScreen 提示，可对照 `SHA256SUMS.txt` 校验哈希后点击「更多信息」→「仍要运行」。",
+      "prerelease": false,
+      "installer": {
+        "name": "PureMusic-0.1.2-x64-setup.exe",
+        "url": "https://github.com/H0308/pure-music/releases/download/v0.1.2/PureMusic-0.1.2-x64-setup.exe",
+        "size": 37938688
+      },
+      "checksumUrl": "https://github.com/H0308/pure-music/releases/download/v0.1.2/SHA256SUMS.txt"
+    },
     {
       "tag": "v0.1.1",
       "version": "0.1.1",
